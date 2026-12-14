@@ -1,0 +1,63 @@
+====================================================================================
+  FILE INTEGRITY VERIFICATION SYSTEM - INTEGRITY VERIFICATION REPORT
+====================================================================================
+Project Name      : FILE INTEGRITY VERIFICATION SYSTEM
+Report Generated  : 2026-12-14T21:23:10
+Scan Date & Time  : 2026-12-14T21:23:10
+Baseline File     : sample_lab_baseline.json
+Baseline Path     : C:\Users\sande\File-Integrity-Verification\data\baselines\sample_lab_baseline.json
+
+------------------------------------------------------------------------------------
+  VERIFICATION SUMMARY COUNTS
+------------------------------------------------------------------------------------
+Total Files Checked : 4
+Unchanged Files     : 1
+Modified Files      : 1
+New Files           : 1
+Deleted Files       : 1
+Errors              : 0
+
+------------------------------------------------------------------------------------
+  DETAILED FILE VERIFICATION RESULTS
+------------------------------------------------------------------------------------
+[1] File Name      : sample1.txt
+    File Path      : C:\Users\sande\File-Integrity-Verification\sample_lab\sample1.txt
+    Status         : MODIFIED
+    Old SHA-256    : 236f2d5907e4d63aae1457e8f93821fff99f712fdd2ba4f2d9e4be2402d71320
+    New SHA-256    : 828c57807fc758d805a2da9f32954f6a591718e8ec2248ed1ae7fe988a2e672d
+    Classification : EXPECTED
+    Explanation    : Intentionally edited sample1.txt (added Port_Secondary: 9443) for Lab Test 3.
+    Notes          : SHA-256 digest differs from baseline.
+
+[2] File Name      : sample4.txt
+    File Path      : C:\Users\sande\File-Integrity-Verification\sample_lab\sample4.txt
+    Status         : NEW FILE
+    Old SHA-256    : N/A
+    New SHA-256    : 72d8888fb865b203828bd1c5329cc890dde67621a41281d5ee44492d93c56875
+    Classification : UNEXPECTED
+    Explanation    : sample4.txt appeared in sample_lab without prior authorization (Lab Test 4).
+    Notes          : File exists in current scan target but not in baseline.
+
+[3] File Name      : sample3.txt
+    File Path      : C:\Users\sande\File-Integrity-Verification\sample_lab\sample3.txt
+    Status         : DELETED FILE
+    Old SHA-256    : e3fe53b45b29ca71d415011a853f92838ce6eb44ac2a1194975231e870e19cbf
+    New SHA-256    : N/A
+    Classification : EXPECTED
+    Explanation    : Intentionally removed sample3.txt to test missing-file detection in Lab Test 5.
+    Notes          : File present in baseline is missing from the current target.
+
+[4] File Name      : sample2.txt
+    File Path      : C:\Users\sande\File-Integrity-Verification\sample_lab\sample2.txt
+    Status         : UNCHANGED
+    Old SHA-256    : c3a439bbf6581dfb4b98a7a3770dfc2ed67ad4d1b19cb597e1a8e7c920f76735
+    New SHA-256    : c3a439bbf6581dfb4b98a7a3770dfc2ed67ad4d1b19cb597e1a8e7c920f76735
+    Classification : N/A (Unchanged)
+    Explanation    : SHA-256 matches baseline.
+    Notes          : SHA-256 matches baseline.
+
+------------------------------------------------------------------------------------
+  FINAL VERIFICATION SUMMARY
+------------------------------------------------------------------------------------
+INTEGRITY ALERT - 1 unexpected change(s) detected and documented. Immediate security review recommended.
+====================================================================================

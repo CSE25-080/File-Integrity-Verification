@@ -1,0 +1,8 @@
+Lab Sample Configuration File 1
+================================
+System: File Integrity Verification Lab
+Host: LAB-WORKSTATION-01
+Port: 8443
+TLS_Enabled: true
+Log_Level: INFO
+Notes: Original baseline configuration for cybersecurity integrity lab.

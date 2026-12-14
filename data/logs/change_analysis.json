@@ -1,0 +1,44 @@
+{
+  "updated_at": "2026-12-14T21:23:10",
+  "changes": {
+    "c:\\users\\sande\\file-integrity-verification\\sample_lab\\sample1.txt|MODIFIED|sample_lab_baseline.json": {
+      "record_key": "c:\\users\\sande\\file-integrity-verification\\sample_lab\\sample1.txt|MODIFIED|sample_lab_baseline.json",
+      "file_name": "sample1.txt",
+      "file_path": "C:\\Users\\sande\\File-Integrity-Verification\\sample_lab\\sample1.txt",
+      "change_type": "MODIFIED",
+      "classification": "EXPECTED",
+      "explanation": "Intentionally edited sample1.txt (added Port_Secondary: 9443) for Lab Test 3.",
+      "old_hash": "236f2d5907e4d63aae1457e8f93821fff99f712fdd2ba4f2d9e4be2402d71320",
+      "new_hash": "828c57807fc758d805a2da9f32954f6a591718e8ec2248ed1ae7fe988a2e672d",
+      "detection_timestamp": "2026-12-14T21:23:10",
+      "documented_timestamp": "2026-12-14T21:23:10",
+      "baseline_name": "sample_lab_baseline.json"
+    },
+    "c:\\users\\sande\\file-integrity-verification\\sample_lab\\sample4.txt|NEW FILE|sample_lab_baseline.json": {
+      "record_key": "c:\\users\\sande\\file-integrity-verification\\sample_lab\\sample4.txt|NEW FILE|sample_lab_baseline.json",
+      "file_name": "sample4.txt",
+      "file_path": "C:\\Users\\sande\\File-Integrity-Verification\\sample_lab\\sample4.txt",
+      "change_type": "NEW FILE",
+      "classification": "UNEXPECTED",
+      "explanation": "sample4.txt appeared in sample_lab without prior authorization (Lab Test 4).",
+      "old_hash": "N/A",
+      "new_hash": "72d8888fb865b203828bd1c5329cc890dde67621a41281d5ee44492d93c56875",
+      "detection_timestamp": "2026-12-14T21:23:10",
+      "documented_timestamp": "2026-12-14T21:23:10",
+      "baseline_name": "sample_lab_baseline.json"
+    },
+    "c:\\users\\sande\\file-integrity-verification\\sample_lab\\sample3.txt|DELETED FILE|sample_lab_baseline.json": {
+      "record_key": "c:\\users\\sande\\file-integrity-verification\\sample_lab\\sample3.txt|DELETED FILE|sample_lab_baseline.json",
+      "file_name": "sample3.txt",
+      "file_path": "C:\\Users\\sande\\File-Integrity-Verification\\sample_lab\\sample3.txt",
+      "change_type": "DELETED FILE",
+      "classification": "EXPECTED",
+      "explanation": "Intentionally removed sample3.txt to test missing-file detection in Lab Test 5.",
+      "old_hash": "e3fe53b45b29ca71d415011a853f92838ce6eb44ac2a1194975231e870e19cbf",
+      "new_hash": "N/A",
+      "detection_timestamp": "2026-12-14T21:23:10",
+      "documented_timestamp": "2026-12-14T21:23:10",
+      "baseline_name": "sample_lab_baseline.json"
+    }
+  }
+}

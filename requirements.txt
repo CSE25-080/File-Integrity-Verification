@@ -1,0 +1,4 @@
+# File Integrity Verification System
+# Built strictly with Python 3 standard library modules:
+# hashlib, os, pathlib, json, datetime, csv, tkinter, ttk, unittest
+# No external third-party packages are required.

@@ -1,0 +1,7 @@
+Lab Sample Network Inventory 3
+==============================
+10.0.1.10  gateway-core     Active
+10.0.1.25  auth-server      Active
+10.0.1.40  audit-collector  Active
+10.0.1.55  backup-node      Standby
+Checksum Verification: Required before deployment.

@@ -1,0 +1,42 @@
+{
+  "application": "FILE INTEGRITY VERIFICATION SYSTEM",
+  "version": "1.0",
+  "algorithm": "SHA-256",
+  "baseline_name": "sample_lab_baseline.json",
+  "created_at": "2026-12-14T21:23:10",
+  "source_folders": [
+    "C:\\Users\\sande\\File-Integrity-Verification\\sample_lab"
+  ],
+  "total_files": 3,
+  "error_count": 0,
+  "files": {
+    "c:\\users\\sande\\file-integrity-verification\\sample_lab\\sample1.txt": {
+      "file_name": "sample1.txt",
+      "file_path": "C:\\Users\\sande\\File-Integrity-Verification\\sample_lab\\sample1.txt",
+      "path_key": "c:\\users\\sande\\file-integrity-verification\\sample_lab\\sample1.txt",
+      "file_size": 247,
+      "modified_time": "2026-12-14T21:18:43",
+      "hash_timestamp": "2026-12-14T21:23:10",
+      "sha256": "236f2d5907e4d63aae1457e8f93821fff99f712fdd2ba4f2d9e4be2402d71320"
+    },
+    "c:\\users\\sande\\file-integrity-verification\\sample_lab\\sample2.txt": {
+      "file_name": "sample2.txt",
+      "file_path": "C:\\Users\\sande\\File-Integrity-Verification\\sample_lab\\sample2.txt",
+      "path_key": "c:\\users\\sande\\file-integrity-verification\\sample_lab\\sample2.txt",
+      "file_size": 203,
+      "modified_time": "2026-12-14T21:18:44",
+      "hash_timestamp": "2026-12-14T21:23:10",
+      "sha256": "c3a439bbf6581dfb4b98a7a3770dfc2ed67ad4d1b19cb597e1a8e7c920f76735"
+    },
+    "c:\\users\\sande\\file-integrity-verification\\sample_lab\\sample3.txt": {
+      "file_name": "sample3.txt",
+      "file_path": "C:\\Users\\sande\\File-Integrity-Verification\\sample_lab\\sample3.txt",
+      "path_key": "c:\\users\\sande\\file-integrity-verification\\sample_lab\\sample3.txt",
+      "file_size": 254,
+      "modified_time": "2026-12-14T21:18:44",
+      "hash_timestamp": "2026-12-14T21:23:10",
+      "sha256": "e3fe53b45b29ca71d415011a853f92838ce6eb44ac2a1194975231e870e19cbf"
+    }
+  },
+  "errors": []
+}

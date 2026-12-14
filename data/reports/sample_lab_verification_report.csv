@@ -1,0 +1,18 @@
+Report Metadata,Value
+Project Name,FILE INTEGRITY VERIFICATION SYSTEM
+Report Generated,2026-12-14T21:23:10
+Scan Date and Time,2026-12-14T21:23:10
+Baseline File Name,sample_lab_baseline.json
+Total Files Checked,4
+Unchanged Files,1
+Modified Files,1
+New Files,1
+Deleted Files,1
+Errors,0
+Final Verification Summary,INTEGRITY ALERT - 1 unexpected change(s) detected and documented. Immediate security review recommended.
+
+File Name,File Path,Status,Old SHA-256,New SHA-256,Classification,User Explanation,Detection Timestamp,Notes
+sample1.txt,C:\Users\sande\File-Integrity-Verification\sample_lab\sample1.txt,MODIFIED,236f2d5907e4d63aae1457e8f93821fff99f712fdd2ba4f2d9e4be2402d71320,828c57807fc758d805a2da9f32954f6a591718e8ec2248ed1ae7fe988a2e672d,EXPECTED,Intentionally edited sample1.txt (added Port_Secondary: 9443) for Lab Test 3.,2026-12-14T21:23:10,SHA-256 digest differs from baseline.
+sample4.txt,C:\Users\sande\File-Integrity-Verification\sample_lab\sample4.txt,NEW FILE,N/A,72d8888fb865b203828bd1c5329cc890dde67621a41281d5ee44492d93c56875,UNEXPECTED,sample4.txt appeared in sample_lab without prior authorization (Lab Test 4).,2026-12-14T21:23:10,File exists in current scan target but not in baseline.
+sample3.txt,C:\Users\sande\File-Integrity-Verification\sample_lab\sample3.txt,DELETED FILE,e3fe53b45b29ca71d415011a853f92838ce6eb44ac2a1194975231e870e19cbf,N/A,EXPECTED,Intentionally removed sample3.txt to test missing-file detection in Lab Test 5.,2026-12-14T21:23:10,File present in baseline is missing from the current target.
+sample2.txt,C:\Users\sande\File-Integrity-Verification\sample_lab\sample2.txt,UNCHANGED,c3a439bbf6581dfb4b98a7a3770dfc2ed67ad4d1b19cb597e1a8e7c920f76735,c3a439bbf6581dfb4b98a7a3770dfc2ed67ad4d1b19cb597e1a8e7c920f76735,N/A,SHA-256 matches baseline.,2026-12-14T21:23:10,SHA-256 matches baseline.

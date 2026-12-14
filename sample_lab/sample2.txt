@@ -1,0 +1,8 @@
+Lab Sample Security Policy 2
+============================
+Policy ID: SEC-POL-2026-01
+Access Control: Least Privilege
+Audit Logging: Enabled
+Hash Algorithm: SHA-256
+Review Cycle: Monthly
+Status: Approved
